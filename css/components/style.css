@@ -1,0 +1,189 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap');
+@import url("containers.css");
+@import url("avatar.css");
+@import url("button.css");
+@import url("banner.css");
+@import url("cards.css");
+
+
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--text-dark);
+  background-color: var(--white);
+  overflow-x: hidden;
+}
+
+
+h1, h2, h3 {
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 52px;
+  color: var(--ocean-deep);
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 26px;
+  color: var(--ocean-deep);
+}
+
+p {
+  color: var(--text-mid);
+  margin-bottom: 16px;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+.section {
+  padding: 90px 0;
+}
+
+.section-alt {
+  background-color: var(--sand);
+}
+
+.section-grid {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.section-grid.reverse {
+  flex-direction: row-reverse;
+}
+
+.section-text {
+  flex: 1;
+}
+
+.section-image {
+  flex: 1;
+  position: relative;
+}
+
+.section-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(10, 22, 40, 0.2);
+}
+
+.image-badge {
+  position: absolute;
+  bottom: -16px;
+  left: 24px;
+  background: var(--accent);
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  padding: 8px 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 20px rgba(249, 115, 22, 0.4);
+}
+
+.section-number {
+  display: inline-block;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 80px;
+  color: var(--wave);
+  opacity: 0.25;
+  line-height: 1;
+  margin-bottom: -20px;
+}
+
+.sport-features {
+  list-style: none;
+  margin: 20px 0 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sport-features li {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-mid);
+  background: var(--foam);
+  border-left: 3px solid var(--wave);
+  padding: 8px 14px;
+  border-radius: 0 6px 6px 0;
+}
+
+
+.choose-section {
+  background: linear-gradient(135deg, var(--ocean-deep) 0%, var(--ocean-mid) 100%);
+}
+
+.section-center-title {
+  text-align: center;
+  font-size: 48px;
+  color: var(--ocean-deep);
+  margin-bottom: 10px;
+}
+
+.section-center-title.white,
+.section-center-sub.white {
+  color: var(--white);
+}
+
+.section-center-sub {
+  text-align: center;
+  color: var(--text-mid);
+  margin-bottom: 50px;
+}
+
+
+.inscription-section {
+  background: linear-gradient(180deg, var(--ocean-deep) 0%, var(--ocean-light) 100%);
+  padding: 100px 0;
+}
+
+
+.footer {
+  background: var(--ocean-deep);
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  padding: 30px 0;
+  font-size: 14px;
+}
+
+.footer strong {
+  color: var(--wave);
+}
+
+
+@media (max-width: 768px) {
+  .section-grid,
+  .section-grid.reverse {
+    flex-direction: column;
+  }
+
+  h2 { font-size: 38px; }
+
+  .section-number { font-size: 60px; }
+}

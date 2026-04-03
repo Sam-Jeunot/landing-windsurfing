@@ -1,0 +1,67 @@
+
+.banner {
+  background-image:
+    linear-gradient(
+      to bottom right,
+      rgba(10, 22, 40, 0.85) 0%,
+      rgba(10, 22, 40, 0.4) 60%,
+      rgba(14, 165, 233, 0.15) 100%
+    ),
+    url(../../images/banner\ image.jpg);
+  background-size: cover;
+  background-position: center top;
+  color: white;
+  padding: 180px 0 140px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.banner::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: white;
+  clip-path: ellipse(55% 100% at 50% 100%);
+}
+
+.banner-tag {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 20px;
+}
+
+.banner-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(80px, 12vw, 160px);
+  line-height: 0.9;
+  color: white;
+  margin-bottom: 24px;
+}
+
+.banner-title span {
+  color: #0ea5e9; 
+  display: block;
+}
+
+.banner-subtitle {
+  font-size: 18px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 40px;
+  letter-spacing: 0.05em;
+}
+
+
+.banner.no-image {
+  background-color: #0a1628;
+}

@@ -1,0 +1,65 @@
+
+.btn-primary {
+  display: inline-block;
+  background-color: #f97316;
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+  box-shadow: 0 6px 24px rgba(249, 115, 22, 0.4);
+}
+
+.btn-primary:hover {
+  background-color: #ea6c0a;  
+  transform: translateY(-2px);
+  box-shadow: 0 10px 32px rgba(249, 115, 22, 0.55);
+}
+
+.btn-primary.btn-small {
+  padding: 10px 22px;
+  font-size: 13px;
+}
+
+.btn-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: #0a1628;  
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 13px 30px;
+  border-radius: 50px;
+  border: 2px solid #0a1628;
+  transition: all 0.25s ease;
+}
+
+.btn-outline:hover {
+  background-color: #0a1628;
+  color: white;
+}
+
+
+.btn-outline-light {
+  display: inline-block;
+  background-color: transparent;
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 13px 30px;
+  border-radius: 50px;
+  border: 2px solid rgba(255,255,255,0.6);
+  transition: all 0.25s ease;
+}
+
+.btn-outline-light:hover {
+  background-color: white;
+  color: #0a1628;
+}
